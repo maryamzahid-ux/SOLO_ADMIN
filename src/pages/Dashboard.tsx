@@ -1,16 +1,13 @@
 import React from 'react';
-import { StatCard, StatusBadge } from '../components/CommonUI.tsx';
+import { StatCard } from '../components/CommonUI.tsx';
 import { 
   Users, 
   UserCheck, 
-  Briefcase, 
   CircleCheckBig, 
-  CircleX, 
   DollarSign, 
   Activity, 
   AlertTriangle,
   ArrowRight,
-  TrendingUp,
   Clock,
   ExternalLink
 } from 'lucide-react';
@@ -25,7 +22,7 @@ import {
   BarChart,
   Bar
 } from 'recharts';
-import { CHART_REVENUE_DATA, CHART_JOBS_DATA, MOCK_USERS, MOCK_JOBS, MOCK_AUDIT_LOGS } from '../utils/mockData';
+import { CHART_REVENUE_DATA, CHART_JOBS_DATA, MOCK_AUDIT_LOGS } from '../utils/mockData.ts';
 
 const Dashboard: React.FC = () => {
   return (
@@ -200,7 +197,7 @@ const Dashboard: React.FC = () => {
                 <Activity size={20} className="text-primary" />
               </div>
               <div className="flex-1 space-y-8 relative after:absolute after:top-0 after:left-[19px] after:bottom-0 after:w-px after:bg-gray-100 px-1">
-                 {MOCK_AUDIT_LOGS.map((log, idx) => (
+                 {MOCK_AUDIT_LOGS.map((log) => (
                     <div key={log.id} className="relative z-10 flex gap-6 group">
                        <div className="w-10 h-10 bg-white border-2 border-gray-100 rounded-full flex items-center justify-center shrink-0 group-hover:border-primary transition-colors duration-300">
                           <div className="w-2 h-2 bg-gray-300 rounded-full group-hover:bg-primary group-hover:scale-150 transition-all"></div>
@@ -222,7 +219,7 @@ const Dashboard: React.FC = () => {
               </div>
            </div>
 
-           {/* Quick Actions Card */}
+           {/* Service Health Card */}
            <div className="card bg-primary/10 border-primary/20">
               <h4 className="text-lg font-black text-gray-900 tracking-tight mb-6">Service Health</h4>
               <div className="space-y-6">

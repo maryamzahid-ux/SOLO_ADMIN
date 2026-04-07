@@ -1,17 +1,10 @@
 import React from 'react';
 import { 
-  Settings as SettingsIcon, 
-  ShieldCheck, 
-  Bell, 
-  CreditCard, 
-  Briefcase, 
-  Globe, 
-  Trash2, 
   Save, 
   Percent, 
   DollarSign, 
   Clock,
-  ExternalLink
+  ShieldAlert
 } from 'lucide-react';
 
 const Settings: React.FC = () => {

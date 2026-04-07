@@ -10,7 +10,7 @@ const generateUsers = (): User[] => [
   { id: '6', name: 'Jessica Taylor', email: 'jess@service.pro', role: 'Professional', status: 'Active', joinedDate: '2023-12-10', avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=Jessica', verified: true },
 ];
 
-const generateJobs = (users: User[]): Job[] => [
+const generateJobs = (): Job[] => [
   { id: 'JOB-001', customerId: '1', customerName: 'Alex Johnson', professionalId: '2', professionalName: 'Sarah Smith', status: 'Completed', amount: 150.00, date: '2024-03-25', serviceType: 'UI Design' },
   { id: 'JOB-002', customerId: '4', customerName: 'Emily Davis', professionalId: '2', professionalName: 'Sarah Smith', status: 'In Progress', amount: 320.00, date: '2024-04-01', serviceType: 'Branding' },
   { id: 'JOB-003', customerId: '1', customerName: 'Alex Johnson', professionalId: '3', professionalName: 'Michael Brown', status: 'Requested', amount: 75.00, date: '2024-04-05', serviceType: 'Copywriting' },
@@ -18,7 +18,7 @@ const generateJobs = (users: User[]): Job[] => [
   { id: 'JOB-005', customerId: '4', customerName: 'Emily Davis', professionalId: '6', professionalName: 'Jessica Taylor', status: 'Completed', amount: 120.00, date: '2024-03-28', serviceType: 'Translation' },
 ];
 
-const generatePayments = (jobs: Job[]): Payment[] => [
+const generatePayments = (): Payment[] => [
   { id: 'PAY-101', jobId: 'JOB-001', amount: 150.00, commission: 22.50, stripeFee: 4.65, netPayout: 122.85, status: 'Succeeded', date: '2024-03-26', professionalName: 'Sarah Smith' },
   { id: 'PAY-105', jobId: 'JOB-005', amount: 120.00, commission: 18.00, stripeFee: 3.78, netPayout: 98.22, status: 'Succeeded', date: '2024-03-29', professionalName: 'Jessica Taylor' },
   { id: 'PAY-102', jobId: 'JOB-002', amount: 320.00, commission: 48.00, stripeFee: 9.58, netPayout: 262.42, status: 'Pending', date: '2024-04-02', professionalName: 'Sarah Smith' },
@@ -36,8 +36,8 @@ const generateAuditLogs = (): AuditLog[] => [
 ];
 
 export const MOCK_USERS = generateUsers();
-export const MOCK_JOBS = generateJobs(MOCK_USERS);
-export const MOCK_PAYMENTS = generatePayments(MOCK_JOBS);
+export const MOCK_JOBS = generateJobs();
+export const MOCK_PAYMENTS = generatePayments();
 export const MOCK_DISPUTES = generateDisputes();
 export const MOCK_AUDIT_LOGS = generateAuditLogs();
 

@@ -3,14 +3,9 @@ import { MOCK_PAYMENTS } from '../utils/mockData.ts';
 import { StatusBadge } from '../components/CommonUI.tsx';
 import { 
   DollarSign, 
-  ArrowUpRight, 
-  ArrowDownLeft, 
   Download, 
   Filter, 
-  CreditCard, 
-  Briefcase, 
   MoreHorizontal,
-  ChevronRight,
   TrendingUp,
   Percent
 } from 'lucide-react';
@@ -127,7 +122,7 @@ const Payments: React.FC = () => {
                         ${payment.netPayout.toFixed(2)}
                      </td>
                      <td className="table-cell">
-                        <StatusBadge status={payment.status} type="payment" />
+                        <StatusBadge status={payment.status} />
                      </td>
                      <td className="table-cell text-right pr-6">
                         {payment.status === 'Pending' ? (

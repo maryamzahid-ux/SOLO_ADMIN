@@ -1,11 +1,7 @@
 import React from 'react';
 import Sidebar from './Sidebar.tsx';
 import Header from './Header.tsx';
-import { motion, AnimatePresence } from 'framer-motion';
-import { useLocation } from 'react-router-dom';
-
 const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
-  const location = useLocation();
 
   return (
     <div className="min-h-screen bg-[#F9FAFB] flex font-sans antialiased text-[#111827]">

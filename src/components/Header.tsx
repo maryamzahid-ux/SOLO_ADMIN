@@ -1,5 +1,5 @@
 import React from 'react';
-import { Search, Bell, Menu, X, Plus, Calendar, FileText } from 'lucide-react';
+import { Search, Bell, Plus } from 'lucide-react';
 
 const Header: React.FC = () => {
   return (

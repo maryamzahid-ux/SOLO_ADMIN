@@ -4,17 +4,10 @@ import { StatusBadge } from '../components/CommonUI.tsx';
 import { 
   Search, 
   Filter, 
-  MapPin, 
   Calendar, 
   Clock, 
-  User, 
-  DollarSign, 
-  FileText, 
   MoreHorizontal, 
-  ExternalLink,
   CircleCheckBig,
-  CircleX,
-  AlertCircle,
   Activity
 } from 'lucide-react';
 
@@ -133,7 +126,7 @@ const Bookings: React.FC = () => {
                      <p className="text-[10px] text-gray-400 font-black uppercase tracking-widest">{job.date}</p>
                   </td>
                   <td className="table-cell">
-                     <StatusBadge status={job.status} type="job" />
+                     <StatusBadge status={job.status} />
                   </td>
                   <td className="table-cell font-black text-gray-900 tracking-tight">
                      ${job.amount.toFixed(2)}

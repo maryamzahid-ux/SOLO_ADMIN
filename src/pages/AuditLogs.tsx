@@ -1,16 +1,10 @@
 import React from 'react';
 import { MOCK_AUDIT_LOGS } from '../utils/mockData.ts';
 import { 
-  Activity, 
   Search, 
   Filter, 
   Download, 
-  Trash2, 
-  User, 
   FileText, 
-  ShieldCheck, 
-  ShieldAlert, 
-  Edit3,
   Calendar
 } from 'lucide-react';
 

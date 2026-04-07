@@ -2,16 +2,11 @@ import React from 'react';
 import { MOCK_JOBS } from '../utils/mockData.ts';
 import { StatusBadge } from '../components/CommonUI.tsx';
 import { 
-  SquareX, 
   Search, 
   Filter, 
   RefreshCcw, 
   MoreHorizontal, 
-  AlertCircle, 
-  Clock, 
-  User, 
-  Briefcase, 
-  DollarSign 
+  AlertCircle
 } from 'lucide-react';
 
 const Cancellations: React.FC = () => {
@@ -76,7 +71,7 @@ const Cancellations: React.FC = () => {
                      ${job.amount.toFixed(2)}
                   </td>
                   <td className="table-cell">
-                     <StatusBadge status={job.status} type="job" />
+                     <StatusBadge status={job.status} />
                   </td>
                    <td className="table-cell">
                       <div className="flex items-center gap-1.5 text-orange-500 text-xs font-bold uppercase tracking-wider">

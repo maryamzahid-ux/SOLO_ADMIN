@@ -9,12 +9,10 @@ import {
   ShieldCheck, 
   Mail, 
   Phone, 
-  MapPin, 
   Calendar,
   ChevronRight,
   UserCheck,
-  UserX,
-  FileText
+  UserX
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 
@@ -109,7 +107,7 @@ const Users: React.FC<{ filter?: string }> = ({ filter }) => {
                    </span>
                 </td>
                 <td className="table-cell">
-                   <StatusBadge status={user.status} type="user" />
+                   <StatusBadge status={user.status} />
                 </td>
                 <td className="table-cell font-medium text-gray-500">
                    {user.joinedDate}

@@ -53,7 +53,7 @@ export const StatCard: React.FC<StatCardProps> = ({ title, value, icon: Icon, tr
   );
 };
 
-export const StatusBadge: React.FC<{ status: string; type?: 'user' | 'job' | 'payment' }> = ({ status, type }) => {
+export const StatusBadge: React.FC<{ status: string }> = ({ status }) => {
   const getStyles = () => {
     switch (status.toLowerCase()) {
       case 'active':

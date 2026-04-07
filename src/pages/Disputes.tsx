@@ -5,17 +5,8 @@ import {
   AlertCircle, 
   Search, 
   Filter, 
-  MessageSquare, 
-  Scale, 
   User, 
-  Briefcase, 
-  ChevronRight, 
-  Clock, 
   FileText,
-  Activity,
-  UserX,
-  CircleCheckBig,
-  CircleX,
   DollarSign
 } from 'lucide-react';
 
